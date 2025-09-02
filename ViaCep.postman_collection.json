@@ -1,0 +1,668 @@
+{
+	"info": {
+		"_postman_id": "b97436a6-6684-4e38-96d0-ab711c459394",
+		"name": "ViaCep",
+		"description": "# Introduction\nWhat does your API do?\n\nConsulta Códigos de Endereçamento Postal (CEP) do Brasil\n\n# Overview\nThings that the developers should know about\n\nPara acessar o webservice, um CEP no formato de {8} dígitos deve ser fornecido, por exemplo: \"01001000\". \nApós o CEP, deve ser fornecido o tipo de retorno desejado, que deve ser \"json\", \"xml\", \"piped\" ou \"querty\".\n\nExemplo de pesquisa por CEP: \nviacep.com.br/ws/01001000/json/\n\n# Authentication\nWhat is the preferred way of using the API?\n\nNão\n\n# Error Codes\nWhat errors and status codes can a user expect?\n\nQuando consultado um CEP de formato inválido, por exemplo: \"950100100\" (9 dígitos), \"95010A10\" (alfanumérico), \"95010 10\" (espaço), o código de retorno da consulta será um 400 (Bad Request). Antes de acessar o webservice, valide o formato do CEP e certifique-se que o mesmo possua {8} dígitos. Exemplo de como validar o formato do CEP em javascript está disponível nos exemplos abaixo.\n\nQuando consultado um CEP de formato válido, porém inexistente, por exemplo: \"99999999\", o retorno conterá um valor de \"erro\" igual a \"true\". Isso significa que o CEP consultado não foi encontrado na base de dados.\n\n# Rate limit\nIs there a limit to the number of requests an user can send?\n\nNão",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "11201688",
+		"_collection_link": "https://martian-sunset-730591.postman.co/workspace/SOFTISE~61a6a8c8-2ef2-46b5-8fde-01ffc0abb411/collection/11201688-b97436a6-6684-4e38-96d0-ab711c459394?action=share&source=collection_link&creator=11201688"
+	},
+	"item": [
+		{
+			"name": "viacep.com.br/ws/:cep/json/",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "viacep.com.br/ws/:cep/json/",
+					"host": [
+						"viacep",
+						"com",
+						"br"
+					],
+					"path": [
+						"ws",
+						":cep",
+						"json",
+						""
+					],
+					"variable": [
+						{
+							"key": "cep",
+							"value": "72155405"
+						}
+					]
+				},
+				"description": "Consulta Códigos de Endereçamento Postal (CEP) do Brasil, path variables com retorno JSON"
+			},
+			"response": [
+				{
+					"name": "viacep.com.br/ws/:cep/json/",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "viacep.com.br/ws/:cep/json/",
+							"host": [
+								"viacep",
+								"com",
+								"br"
+							],
+							"path": [
+								"ws",
+								":cep",
+								"json",
+								""
+							],
+							"variable": [
+								{
+									"key": "cep",
+									"value": "01001000"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.16.0"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 27 Sep 2019 14:04:01 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, OPTIONS"
+						},
+						{
+							"key": "Access-Control-Allow-Headers",
+							"value": "Content-Type, X-Request-With, X-Requested-By"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Control-Max-Age",
+							"value": "86400"
+						},
+						{
+							"key": "Expires",
+							"value": "Fri, 27 Sep 2019 15:04:01 GMT"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "max-age=3600"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "public"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"cep\": \"01001-000\",\n    \"logradouro\": \"Praça da Sé\",\n    \"complemento\": \"lado ímpar\",\n    \"bairro\": \"Sé\",\n    \"localidade\": \"São Paulo\",\n    \"uf\": \"SP\",\n    \"unidade\": \"\",\n    \"ibge\": \"3550308\",\n    \"gia\": \"1004\"\n}"
+				}
+			]
+		},
+		{
+			"name": "viacep.com.br/ws/01001000/json/",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "viacep.com.br/ws/01001000/json/",
+					"host": [
+						"viacep",
+						"com",
+						"br"
+					],
+					"path": [
+						"ws",
+						"01001000",
+						"json",
+						""
+					]
+				},
+				"description": "Consulta Códigos de Endereçamento Postal (CEP) do Brasil com retorno JSON"
+			},
+			"response": [
+				{
+					"name": "viacep.com.br/ws/01001000/json/",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "viacep.com.br/ws/01001000/json/",
+							"host": [
+								"viacep",
+								"com",
+								"br"
+							],
+							"path": [
+								"ws",
+								"01001000",
+								"json",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.16.0"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 27 Sep 2019 14:03:43 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, OPTIONS"
+						},
+						{
+							"key": "Access-Control-Allow-Headers",
+							"value": "Content-Type, X-Request-With, X-Requested-By"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Control-Max-Age",
+							"value": "86400"
+						},
+						{
+							"key": "Expires",
+							"value": "Fri, 27 Sep 2019 15:03:43 GMT"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "max-age=3600"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "public"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"cep\": \"01001-000\",\n    \"logradouro\": \"Praça da Sé\",\n    \"complemento\": \"lado ímpar\",\n    \"bairro\": \"Sé\",\n    \"localidade\": \"São Paulo\",\n    \"uf\": \"SP\",\n    \"unidade\": \"\",\n    \"ibge\": \"3550308\",\n    \"gia\": \"1004\"\n}"
+				},
+				{
+					"name": "Default",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "viacep.com.br/ws/01001000/json/",
+							"host": [
+								"viacep",
+								"com",
+								"br"
+							],
+							"path": [
+								"ws",
+								"01001000",
+								"json",
+								""
+							]
+						}
+					},
+					"_postman_previewlanguage": "Text",
+					"header": [],
+					"cookie": [],
+					"body": ""
+				}
+			]
+		},
+		{
+			"name": "viacep.com.br/ws/:cep/xml/",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://viacep.com.br/ws/:cep/xml/",
+					"protocol": "http",
+					"host": [
+						"viacep",
+						"com",
+						"br"
+					],
+					"path": [
+						"ws",
+						":cep",
+						"xml",
+						""
+					],
+					"variable": [
+						{
+							"key": "cep",
+							"value": "01001000"
+						}
+					]
+				},
+				"description": "Consulta Códigos de Endereçamento Postal (CEP) do Brasil, path variables com retorno XML"
+			},
+			"response": [
+				{
+					"name": "viacep.com.br/ws/:cep/xml/",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://viacep.com.br/ws/:cep/xml/",
+							"protocol": "http",
+							"host": [
+								"viacep",
+								"com",
+								"br"
+							],
+							"path": [
+								"ws",
+								":cep",
+								"xml",
+								""
+							],
+							"variable": [
+								{
+									"key": "cep",
+									"value": "01001000"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "xml",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.16.0"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 27 Sep 2019 14:08:21 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/xhtml+xml"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, OPTIONS"
+						},
+						{
+							"key": "Access-Control-Allow-Headers",
+							"value": "Content-Type, X-Request-With, X-Requested-By"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Control-Max-Age",
+							"value": "86400"
+						},
+						{
+							"key": "Expires",
+							"value": "Fri, 27 Sep 2019 15:08:21 GMT"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "max-age=3600"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "public"
+						}
+					],
+					"cookie": [],
+					"body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<xmlcep>\n    <cep>01001-000</cep>\n    <logradouro>Praça da Sé</logradouro>\n    <complemento>lado ímpar</complemento>\n    <bairro>Sé</bairro>\n    <localidade>São Paulo</localidade>\n    <uf>SP</uf>\n    <unidade></unidade>\n    <ibge>3550308</ibge>\n    <gia>1004</gia>\n</xmlcep>"
+				}
+			]
+		},
+		{
+			"name": "viacep.com.br/ws/01001000/xml/",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://viacep.com.br/ws/01001000/xml/",
+					"protocol": "https",
+					"host": [
+						"viacep",
+						"com",
+						"br"
+					],
+					"path": [
+						"ws",
+						"01001000",
+						"xml",
+						""
+					]
+				},
+				"description": "Consulta Códigos de Endereçamento Postal (CEP) do Brasil com retorno XML"
+			},
+			"response": [
+				{
+					"name": "https://viacep.com.br/ws/01001000/xml/",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://viacep.com.br/ws/01001000/xml/",
+							"protocol": "https",
+							"host": [
+								"viacep",
+								"com",
+								"br"
+							],
+							"path": [
+								"ws",
+								"01001000",
+								"xml",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "xml",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.16.0"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 27 Sep 2019 14:01:17 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/xhtml+xml"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, OPTIONS"
+						},
+						{
+							"key": "Access-Control-Allow-Headers",
+							"value": "Content-Type, X-Request-With, X-Requested-By"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Control-Max-Age",
+							"value": "86400"
+						},
+						{
+							"key": "Expires",
+							"value": "Fri, 27 Sep 2019 15:01:17 GMT"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "max-age=3600"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "public"
+						}
+					],
+					"cookie": [],
+					"body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<xmlcep>\n    <cep>01001-000</cep>\n    <logradouro>Praça da Sé</logradouro>\n    <complemento>lado ímpar</complemento>\n    <bairro>Sé</bairro>\n    <localidade>São Paulo</localidade>\n    <uf>SP</uf>\n    <unidade></unidade>\n    <ibge>3550308</ibge>\n    <gia>1004</gia>\n</xmlcep>"
+				}
+			]
+		},
+		{
+			"name": "BadRequestSample",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://viacep.com.br/ws/0100100/json/",
+					"protocol": "https",
+					"host": [
+						"viacep",
+						"com",
+						"br"
+					],
+					"path": [
+						"ws",
+						"0100100",
+						"json",
+						""
+					]
+				},
+				"description": "Quando consultado um CEP de formato inválido, por exemplo: \"950100100\" (9 dígitos), \"95010A10\" (alfanumérico), \"95010 10\" (espaço), o código de retorno da consulta será um 400 (Bad Request). Antes de acessar o webservice, valide o formato do CEP e certifique-se que o mesmo possua {8} dígitos."
+			},
+			"response": [
+				{
+					"name": "BadRequestSample",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://viacep.com.br/ws/0100100/json/",
+							"protocol": "https",
+							"host": [
+								"viacep",
+								"com",
+								"br"
+							],
+							"path": [
+								"ws",
+								"0100100",
+								"json",
+								""
+							]
+						}
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": "html",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.16.0"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 27 Sep 2019 14:28:06 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "text/html; charset=utf-8"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						}
+					],
+					"cookie": [],
+					"body": "<h3>ViaCEP Bad Request (400)</h3>"
+				}
+			]
+		},
+		{
+			"name": "NotFindSample",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://viacep.com.br/ws/99999999/json/",
+					"protocol": "https",
+					"host": [
+						"viacep",
+						"com",
+						"br"
+					],
+					"path": [
+						"ws",
+						"99999999",
+						"json",
+						""
+					]
+				},
+				"description": "Quando consultado um CEP de formato válido, porém inexistente, por exemplo: \"99999999\", o retorno conterá um valor de \"erro\" igual a \"true\". Isso significa que o CEP consultado não foi encontrado na base de dados."
+			},
+			"response": [
+				{
+					"name": "NotFindSample",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://viacep.com.br/ws/99999999/json/",
+							"protocol": "https",
+							"host": [
+								"viacep",
+								"com",
+								"br"
+							],
+							"path": [
+								"ws",
+								"99999999",
+								"json",
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Server",
+							"value": "nginx/1.16.0"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 27 Sep 2019 14:33:17 GMT"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Access-Control-Allow-Origin",
+							"value": "*"
+						},
+						{
+							"key": "Access-Control-Allow-Methods",
+							"value": "GET, OPTIONS"
+						},
+						{
+							"key": "Access-Control-Allow-Headers",
+							"value": "Content-Type, X-Request-With, X-Requested-By"
+						},
+						{
+							"key": "Access-Control-Allow-Credentials",
+							"value": "true"
+						},
+						{
+							"key": "Access-Control-Max-Age",
+							"value": "86400"
+						},
+						{
+							"key": "Expires",
+							"value": "Fri, 27 Sep 2019 15:33:17 GMT"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "max-age=3600"
+						},
+						{
+							"key": "Cache-Control",
+							"value": "public"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"erro\": true\n}"
+				}
+			]
+		}
+	]
+}
